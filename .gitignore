@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+hindi_english_parallel.csv
+hindi_english_parallel.csv.zip
+hi_proc.csv
+en_proc.csv
+phrase_tags.csv
